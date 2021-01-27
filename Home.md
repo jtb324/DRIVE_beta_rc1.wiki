@@ -1,5 +1,3 @@
-Welcome to the MEGA_CLI_project_0.9_rc3 wiki!
-
 # MEGA_ID (*Name is a work in progress*)
 
 
