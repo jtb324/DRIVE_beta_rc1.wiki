@@ -3,6 +3,7 @@
 
 **About**
 * [[About]]
+* [[Documentation]]
 
 **Getting Started**
 * [[Installation]]
