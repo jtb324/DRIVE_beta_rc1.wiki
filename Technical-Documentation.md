@@ -1,0 +1,1 @@
+This page describe some technical notes of the project such as the output structure
