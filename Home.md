@@ -1,4 +1,6 @@
-# MEGA_ID (*Name is a work in progress*)
+Welcome to **{insert official name of project here}**
+
+This wiki is designed to give an overview of the project's purpose, progress, and to give examples how to use the program.
 
 
 ## What is MEGA_ID:
