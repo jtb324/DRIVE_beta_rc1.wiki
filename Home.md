@@ -8,5 +8,5 @@ This wiki is designed to give an overview of the project's purpose, progress, an
 
 |                   **About**               |                 **Installation**              |               **Example**              |
 |-------------------------------------------|---                                            |---                                     |
-|                                           |                                               |[Example script](Example)               |
+|[About](About)                             |                                               |[Example script](Example)               |
 |Introduction to {insert name} and the motivation behind it|Quick walkthough of how to install the program|Walk through an example script to understand what arguments the program is expecting|
