@@ -9,4 +9,4 @@ This wiki is designed to give an overview of the project's purpose, progress, an
 |             **About**     |**Technical Notes**                     |    **Installation**       |               **Example**              |
 |---------------------------|---                                     |---                        |---                                     |
 |[About](About)             |[Technical Notes](Documentation)|                           |[Example script](Example)               |
-|Introduction to DRIVE and the motivation behind it|Documentation on the output structure|Quick walkthough of how to install the program|Walk through an example script to understand what arguments the program is expecting|
+|Introduction to **DRIVE** and the motivation behind it|Documentation on the output structure|Quick walkthough of how to install the program|Walk through an example script to understand what arguments the program is expecting|
