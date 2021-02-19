@@ -1,4 +1,4 @@
-Welcome to **{insert official name of project here}**
+Welcome to DRIVE: Distant Relatedness for Identification and variant Evaluation
 
 This wiki is designed to give an overview of the project's purpose, progress, and to give examples how to use the program.
 
